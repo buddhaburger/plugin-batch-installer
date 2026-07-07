@@ -1,0 +1,5 @@
+.DS_Store
+._*
+*.log
+plugin_install_log.txt
+Plugin Batch Installer.app/
